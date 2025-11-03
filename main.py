@@ -112,7 +112,17 @@ def filtruoti_masyva(masyvas, poriniai=True):
 skaiciai = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
 print("Poriniai:", filtruoti_masyva(skaiciai, True))
 print("Neporiniai:", filtruoti_masyva(skaiciai, False))
-
+def number_is_prime(n):
+    if n < 2:
+        return False
+    for i in range(2, int(n**0.5) + 1):
+        if n % i == 0:
+            return False
+    return True
+print(number_is_prime(2))
+print(number_is_prime(4))
+print(number_is_prime(17))
+print(number_is_prime(1))
 
 
 
