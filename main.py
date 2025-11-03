@@ -45,7 +45,7 @@ def generuok_random_masyva(min_reiksme, max_reiksme, length):
         skaicius = random.randint(min_reiksme, max_reiksme)
         masyvas.append(skaicius)
     return masyvas
-rezultatas = generuok_random_masyva(3, 13, 33)
+rezultatas = generuok_random_masyva(1, 3, 5)
 print("Sugeneruotas masyvas:", rezultatas)
 import random
 def g_random_mas(min_reiksme, max_reiksme, length):
@@ -56,7 +56,7 @@ def g_random_mas(min_reiksme, max_reiksme, length):
     return masyvas
 def suma_masyvo(masyvas):
     return sum(masyvas)
-rezultatas = generuok_random_masyva(3, 13, 33)
+rezultatas = generuok_random_masyva(1, 3, 5)
 print("Sugeneruotas masyvas:", rezultatas)
 suma = suma_masyvo(rezultatas)
 print("Masyvo elementų suma:", suma)
@@ -71,12 +71,52 @@ def vidurkis_masyvo(masyvas):
     if len(masyvas) == 0:
         return 0
     return sum(masyvas) / len(masyvas)
-masyvas = generuok_random_masyva(3, 13, 33)
+masyvas = generuok_random_masyva(1, 3, 5)
 print("Sugeneruotas masyvas:", masyvas)
 vid = vidurkis_masyvo(masyvas)
 print("Masyvo elementų vidurkis:", round(vid, 2))
 # Sukurkite Funkciją kuri priimtų du skaičius ir
 # atspausdintų stačiakampį užpildytą žvaigždutėmis.
 # Pirmas skaičius- išoriniam ciklui, antras vidiniam.
+
+
+def skaiciuoti_sakini(sakinys):
+    simboliu = len(sakinys)
+    tarpu = sakinys.count(" ")
+    print(f"Sakinyje yra {simboliu} simbolių ir {tarpu} tarpų.")
+sak = "Šiandien labai graži diena"
+skaiciuoti_sakini(sak)
+def uzk_sakinis(sakinys):
+    kodavimas = sakinys[::-1]
+    return kodavimas
+rezultatas = uzk_sakinis("Naglis")
+print(rezultatas)
+def spausdinti_sveikus(masyvas):
+    for x in masyvas:
+        if type(x) == int:
+            print(x)
+duomenys = [10, 2.5, "Labas", 7, 3.14, 42]
+spausdinti_sveikus(duomenys)
+def word_count(tekstas):
+    zodziai = tekstas.split()   # padalina tekstą pagal tarpus
+    return len(zodziai)
+sakinys = "Šiandien labai graži diena"
+kiek = word_count(sakinys)
+print("Žodžių skaičius:", kiek)
+def filtruoti_masyva(masyvas, poriniai=True):
+    if poriniai:
+        return [x for x in masyvas if x % 2 == 0]  # paliekam tik porinius
+    else:
+        return [x for x in masyvas if x % 2 != 0]
+    skaiciai = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+skaiciai = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+print("Poriniai:", filtruoti_masyva(skaiciai, True))
+print("Neporiniai:", filtruoti_masyva(skaiciai, False))
+
+
+
+
+
+
 
 
